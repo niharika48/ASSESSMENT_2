@@ -3,11 +3,11 @@
 int main() {
         int main() {
     int num;
-     printf("Enter an integer: ");
+     printf("Enter an positive integer: ");
     scanf("%d", &num);
     if (num % 2 == 0)
-    printf("%d is even.\n", num);
+    printf("%d is even.\n\n\t", num);
     else
-            printf("%d is odd.\n", num);
+            printf("%d is odd.\n\n", num);
     return 0;
 }
