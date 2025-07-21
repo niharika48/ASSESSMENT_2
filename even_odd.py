@@ -10,5 +10,9 @@ int main() {
     else
             printf("%d is odd.\n\n", num);
             printf("%d it is odd.\n", num);
+    printf("%d it a is even.\n", num);
+    else
+            printf("%d it is is odd.\n", num);
+i
     return 0;
 }
