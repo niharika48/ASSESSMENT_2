@@ -2,4 +2,6 @@
 
 int main() {
         int main() {
-    int num;i
+    int num;
+     printf("Enter an integer: ");
+    scanf("%d", &num);
